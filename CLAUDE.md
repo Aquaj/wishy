@@ -27,10 +27,11 @@ Wishy is a single-purpose wishlist management application built with Ruby on Rai
 All product and technical decisions are documented. Refer to these files:
 
 - **`doc/FEATURES.md`** - Detailed feature specifications and user flows
-- **`doc/ROADMAP.md`** - MVP scope and future enhancements
+- **`doc/ROADMAP.md`** - Version milestones and feature prioritization
 - **`doc/ARCHITECTURE.md`** - Technical stack and architectural decisions
 - **`doc/DATA_MODEL.md`** - Database schema and relationships
 - **`doc/DEVELOPMENT.md`** - Setup instructions, testing standards, code style guidelines
+- **`doc/CURRENT_STATE.md`** - My personal scratchpad (gitignored, not committed)
 
 **Update these documents as decisions are made or requirements change.**
 
