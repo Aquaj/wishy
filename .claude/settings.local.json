@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rails --version)",
+      "mcp__context7__resolve-library-id",
+      "Bash(ruby --version)",
+      "Bash(gh:*)",
+      "Bash(docker-compose build:*)",
+      "Bash(bundle install)",
+      "Bash(bundle update:*)",
+      "Bash(rails generate:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git config:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
