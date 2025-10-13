@@ -84,12 +84,15 @@ Refer to `doc/DEVELOPMENT.md` for comprehensive setup and development instructio
 ## Development Workflow
 
 ### Branch & PR Process
-1. Create feature branch from `main` with descriptive name (e.g., `feat/wishlist-password-protection`)
-2. Use conventional commit messages: `feat:`, `fix:`, `refactor:`, `test:`, `docs:`, `chore:`
-3. Keep PRs small and focused on a single feature or fix
-4. Include both implementation and tests in the same PR
-5. Open PR proactively after planning
-6. Squash commits before merging for clean history
+1. **Before starting work**: Create feature branch from `main` with descriptive name (e.g., `feat/wishlist-password-protection`)
+2. **As you work**: Commit changes incrementally with conventional commit messages: `feat:`, `fix:`, `refactor:`, `test:`, `docs:`, `chore:`
+3. **After first meaningful commit**: Push branch and open PR immediately (even if work incomplete) - this enables early feedback and visibility
+4. **During development**: Continue committing and pushing changes to the PR
+5. **PR scope**: Keep PRs small and focused on a single feature or fix
+6. **PR contents**: Include both implementation and tests in the same PR
+7. **Before merging**: Squash commits for clean history
+
+**Key point**: Open PRs early! Don't wait until all work is complete. The PR is a workspace for collaboration and review, not just a final submission.
 
 ### Testing Standards
 - Aim for **90% test coverage minimum**
